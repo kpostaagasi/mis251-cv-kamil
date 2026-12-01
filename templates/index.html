@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ cv.name }} | CV & Resume Assistant</title>
+  <meta name="description" content="{{ cv.name }}: {{ cv.headline }}. Interactive CV with an AI resume assistant.">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="layout">
+    <article class="cv" aria-label="Curriculum vitae">
+      <header class="cv-header">
+        <h1>{{ cv.name }}</h1>
+        <p class="headline">{{ cv.headline }}</p>
+        <p class="meta">{{ cv.location }}</p>
+        <nav class="links" aria-label="Contact links">
+          {% for link in cv.links %}<a href="{{ link.href }}" rel="noopener" {% if link.href.startswith('http') %}target="_blank"{% endif %}>{{ link.label }}</a>{% endfor %}
+        </nav>
+      </header>
+
+      <section><h2>Summary</h2><p>{{ cv.summary }}</p></section>
+
+      {% for key, heading in [('experience', 'Experience'), ('education', 'Education'), ('projects', 'Selected Projects')] %}
+      <section>
+        <h2>{{ heading }}</h2>
+        {% for item in cv[key] %}
+        <div class="item">
+          <div class="item-head"><h3>{{ item.title }}</h3><span class="date">{{ item.date }}</span></div>
+          <p class="sub">{{ item.subtitle }}</p>
+          {% if item.bullets %}<ul>{% for b in item.bullets %}<li>{{ b }}</li>{% endfor %}</ul>{% endif %}
+        </div>
+        {% endfor %}
+      </section>
+      {% endfor %}
+
+      <section>
+        <h2>Skills</h2>
+        <dl class="skills">{% for s in cv.skills %}<dt>{{ s.group }}</dt><dd>{{ s.items }}</dd>{% endfor %}</dl>
+      </section>
+
+      <section>
+        <h2>Licensing, Programs & Certifications</h2>
+        <ul>{% for c in cv.certifications %}<li>{{ c }}</li>{% endfor %}</ul>
+      </section>
+
+      <section>
+        <h2>Languages & Interests</h2>
+        <p>{{ cv.languages | join(' · ') }}</p>
+        <p class="sub">{{ cv.interests }}</p>
+      </section>
+    </article>
+
+    <aside class="chat" aria-label="Resume assistant">
+      <div class="chat-head">
+        <h2>Resume Assistant</h2>
+        <p>Ask about {{ cv.name.split(' ')[0] }}'s experience, education, projects or skills. Answers come only from this CV.</p>
+      </div>
+      <div class="suggestions">
+        <button type="button" data-q="What does Kamil do at BV Portföy?">Current role</button>
+        <button type="button" data-q="What did Kamil work on at the Türkiye Wealth Fund?">TVF internship</button>
+        <button type="button" data-q="What are Kamil's technical skills?">Technical skills</button>
+        <button type="button" data-q="Which languages does Kamil speak?">Languages</button>
+      </div>
+      <div id="chat-log" class="chat-log" role="log" aria-live="polite"></div>
+      <form id="chat-form" class="chat-form">
+        <label for="chat-input" class="sr-only">Your question</label>
+        <input id="chat-input" type="text" maxlength="500" autocomplete="off" placeholder="Ask a question about this CV…" required>
+        <button id="send-btn" type="submit">Send</button>
+      </form>
+      <div class="chat-foot">
+        <button id="clear-btn" type="button" class="link-btn">Clear chat</button>
+        <span>Powered by Google Gemini · hosted on Render</span>
+      </div>
+    </aside>
+  </main>
+  <script src="{{ url_for('static', filename='chat.js') }}"></script>
+</body>
+</html>

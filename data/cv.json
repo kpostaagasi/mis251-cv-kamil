@@ -1,0 +1,88 @@
+{
+  "name": "Kamil Postaağası",
+  "headline": "International Trade & Management Information Systems student, Boğaziçi University",
+  "location": "Istanbul, Türkiye",
+  "links": [
+    {"label": "Email", "href": "mailto:kamilpostaagasi@gmail.com", "text": "kamilpostaagasi@gmail.com"},
+    {"label": "LinkedIn", "href": "https://www.linkedin.com/in/kpostaagasi", "text": "linkedin.com/in/kpostaagasi"},
+    {"label": "GitHub", "href": "https://github.com/kpostaagasi", "text": "github.com/kpostaagasi"}
+  ],
+  "summary": "International Trade major and Management Information Systems double major at Boğaziçi University, currently a fund management intern at BV Portföy. Works on fund and peer-group performance analysis, fixed income and fundamental analysis, and builds the Python data pipelines behind that work.",
+  "education": [
+    {
+      "title": "Boğaziçi University",
+      "subtitle": "B.A. International Trade (major) & Management Information Systems (double major), Istanbul",
+      "date": "Sep 2023 – Jun 2028 (expected)",
+      "bullets": [
+        "Finance & Economics: Special Topics in Finance – Fintech, Financial Decision Making, Financial Accounting, Micro- and Macroeconomics, Exchange Rate Regimes & Trade",
+        "Data & Systems: Applied Statistics I–II, Algorithms & Programming, Intermediate Programming, Information Systems for Trade, IT Infrastructures (MIS 251), Web Based Application Programming (MIS 233), System Analysis & Design (MIS 321)",
+        "Trade & Law: International Trade Theories & Policies, International Economic Law, International Trade Operations"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "title": "BV Portföy Yönetimi A.Ş.",
+      "subtitle": "Fund Management Intern, Istanbul",
+      "date": "Aug 2026 – Present",
+      "bullets": [
+        "Builds competitive analysis workbooks benchmarking BV Portföy funds (RUT, BVV, BTK, MTD, BV1) against their TEFAS category peers at position level, using holdings data from KAP portfolio allocation reports.",
+        "Developed the supporting Python pipeline (KAP API extraction, report parsing, ticker normalization, automated audit), recomputing portfolio weights as position value over total fund size.",
+        "Tracks fund returns against TEFAS peer groups and follows macro and market developments (rates, inflation, TCMB policy).",
+        "Conducts fundamental analysis on BIST-listed companies: financial statements, sector data and valuation multiples."
+      ]
+    },
+    {
+      "title": "Türkiye Wealth Fund (TVF)",
+      "subtitle": "International Capital Markets & Project Finance Intern, Istanbul",
+      "date": "Jul 2026 – Aug 2026",
+      "bullets": [
+        "Prepared daily updates on macroeconomic, rates, fixed-income and issuer news for the team.",
+        "Performed Eurobond spread analysis and Excel-based analytical assignments supporting team research.",
+        "Prepared a sustainable debt research project and presentation on PIF's 2025 euro green bond and Xylem's 2026 senior blue notes, based on primary offering documents."
+      ]
+    },
+    {
+      "title": "Serhat Mobilya A.Ş.",
+      "subtitle": "Export Assistant Intern, Kayseri",
+      "date": "Jul 2024 – Aug 2024",
+      "bullets": [
+        "Reviewed customer demand, pricing structures and cost components at a furniture exporter serving more than 50 countries, supporting export workflows across sales, logistics and production."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Türkiye Macro & BIST Data Dashboard",
+      "subtitle": "Internal tool, BV Portföy",
+      "date": "Aug 2026 – Present",
+      "bullets": ["Designing an internal dashboard that consolidates Turkish macroeconomic and BIST market data for the investment team, with series from the TCMB EVDS API."]
+    },
+    {
+      "title": "Sustainable Debt Trends in International Capital Markets",
+      "subtitle": "Internship research project, Türkiye Wealth Fund",
+      "date": "Jul 2026 – Aug 2026",
+      "bullets": ["Researched green and blue bond standards, use-of-proceeds governance, second-party opinions and the greenium evidence; built two transaction case studies into a report and a 15-minute presentation."]
+    },
+    {
+      "title": "AI-Powered CV Web Application (MIS 251)",
+      "subtitle": "This website",
+      "date": "Dec 2026",
+      "bullets": ["Flask backend on Render PaaS that proxies a CV-grounded Gemini chatbot; the API key stays in server environment variables, with input limits, per-IP rate limiting and XSS-safe rendering."]
+    }
+  ],
+  "certifications": [
+    "SPL Capital Market Activities Level 3 licensing examinations (in progress)",
+    "TSKB, Geleceğin Finansı Akademisi (2026)",
+    "McKinsey & Company, McKinsey Forward Program",
+    "Sabancı University, CEF Finance Program",
+    "Yetkin Gençler, YetGen 21st Century Skills Awareness Training Program"
+  ],
+  "skills": [
+    {"group": "Finance & Markets", "items": "Fund and peer-group performance analysis, portfolio holdings analysis, Eurobond and credit spread analysis, fixed income, sustainable debt (green and blue bonds), fundamental and financial statement analysis, valuation"},
+    {"group": "Data & Technology", "items": "Excel (PivotTables, lookups, formulas), Python (pandas, automation), financial data APIs (KAP, TEFAS, TCMB EVDS), JavaScript, HTML/CSS, basic SQL, Git/GitHub, AI tools (LLM APIs, MCP, workflow automation)"},
+    {"group": "Research & Communication", "items": "Primary-document review, market monitoring, structured research, data validation and audit discipline, financial presentations and reporting"}
+  ],
+  "languages": ["Turkish (native)", "English (advanced, C1)", "Spanish (pre-intermediate, A2–B1)"],
+  "interests": "Portfolio management, fixed income, fundamental analysis, fintech, financial data analysis, LLM-based workflow automation"
+}
